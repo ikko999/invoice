@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>发票信息</title>
+
+<style>
+
+body{
+    margin:0;
+    background:#ededed;
+    font-family:-apple-system,BlinkMacSystemFont,
+    "PingFang SC","Helvetica Neue",sans-serif;
+}
+
+.card{
+    width:92%;
+    max-width:720px;
+    margin:35px auto;
+    background:#fff;
+    padding:65px 45px;
+    box-sizing:border-box;
+    border-radius:18px;
+}
+
+.title{
+    text-align:center;
+    font-size:52px;
+    font-weight:500;
+    color:#111;
+    margin-bottom:40px;
+}
+
+.desc{
+    text-align:center;
+    font-size:28px;
+    line-height:1.8;
+    color:#444;
+    margin-bottom:100px;
+}
+
+.item{
+    display:flex;
+    margin-bottom:55px;
+    align-items:center;
+}
+
+.label{
+    width:220px;
+    font-size:30px;
+    color:#999;
+}
+
+.value{
+    flex:1;
+    font-size:34px;
+    color:#111;
+    font-weight:500;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="title">
+        发票信息
+    </div>
+
+    <div class="desc">
+    </div>
+
+    <div class="item">
+        <div class="label">发票号码</div>
+        <div class="value">26232000000415211176</div>
+    </div>
+
+    <div class="item">
+        <div class="label">合计金额</div>
+        <div class="value">¥65.00(含税)</div>
+    </div>
+
+    <div class="item">
+        <div class="label">开票
+        < img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://apple.com">
+        
